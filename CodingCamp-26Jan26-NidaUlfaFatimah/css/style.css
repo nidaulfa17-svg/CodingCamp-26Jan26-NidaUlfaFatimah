@@ -1,0 +1,14 @@
+.logo {
+    height: 75px;
+    width: 75px;
+    background-color: darkgrey;
+    border-radius: 50%;
+    background-image: url(https://img.freepik.com/premium-vector/green-globe-surrounded-by-leaves-arrows-symbolizing-growth-movement-detailed-diagram-stateoftheart-suspension-bridge_585735-32620.jpg);
+    background-size: cover;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
